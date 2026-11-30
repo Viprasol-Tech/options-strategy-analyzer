@@ -327,12 +327,13 @@ PoP ≈ 1 − |Δ_short|
 For a **defined-risk credit spread**:
 
 ```
-PoP ≈ 1 − (Max loss / Width) = 1 − (W − C) / W = C / W
+PoP ≈ 1 − C / W = (W − C) / W = Max loss / Width
 ```
 
 (The premium-implied probability that price stays past the short strike at
-expiry. Both estimates should agree to within a few points; if they don't,
-report both and note the divergence.)
+expiry. `C / W` on its own is the premium-implied probability of max
+loss, not PoP. Both estimates should agree to within a few points; if they
+don't, report both and note the divergence.)
 
 For an **iron condor** (two-sided short premium), PoP is approximately:
 

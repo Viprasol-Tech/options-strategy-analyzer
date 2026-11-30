@@ -109,7 +109,7 @@ honest answer:
 - **Probability of MAX profit (XYZ ≥ $95 at expiry):** ≈ **75%**
   (`1 − |Δ_short|`).
 - **Probability of MAX loss (XYZ ≤ $90 at expiry):** ≈ **24%**
-  (`(W − C) / W`... rough, premium-implied).
+  (`C / W`... rough, premium-implied).
 
 > **PoP is the premium-implied probability, not edge.** If IV is fairly
 > priced for this name, EV ≈ 0 before fees and slippage. A 75% PoP with a

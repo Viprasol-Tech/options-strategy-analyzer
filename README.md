@@ -107,7 +107,7 @@ the same way every time.
 - **IV-rank heuristic** — sell premium when IVR > 50, buy when < 30; skew
   and term-structure notes when they matter.
 - **PoP estimator with the EV caveat** — `1 − |Δ_short|` for short premium,
-  `1 − max_loss/width` for credit spreads, both estimates reported when they
+  `1 − credit/width` for credit spreads, both estimates reported when they
   diverge.
 - **Risk-management plan** — 1–2% account-max-loss sizing, 25–50% profit
   target, 21-DTE management, assignment/ex-div risk, liquidity threshold.
